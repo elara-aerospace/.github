@@ -1,16 +1,29 @@
-<!--
+# Elara Aerospace
 
-**Here are some ideas to get you started:**
+**Reusable flight systems for European research and education.**
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Elara Aerospace is a student-led nonprofit based in Garching near Munich, Germany. We bring students and industry partners together to build flight hardware, develop the software around it, and learn what it takes to run a flight programme.
 
-![Open Source at Elara Aerospace](https://github.com/ignition-aerospace/.github/blob/main/images/elara_aerospace_cover.png) 
+[Explore Hopper](https://elara-aerospace.com/starleap.html) · [Browse repositories](https://github.com/orgs/elara-aerospace/repositories) · [Join the team](https://elara-aerospace.com/team.html) · [Partner with us](https://elara-aerospace.com/partner-with-us.html)
 
-## Get Involved 🛠️
+[<img src="https://elara-aerospace.com/assets/optimized/site/hopper-hopper-design-with-four-landing-legs-propellant-tanks-and-engine-b440f603.webp" alt="Elara Aerospace Hopper flight demonstrator in a design rendering, standing on four landing legs" width="100%">](https://elara-aerospace.com/starleap.html)
 
-Right now, Elara Aerospace and the Open Source community are building amazing software together, and there are excellent "good first issue" opportunities, if you're looking to get involved.
+*Hopper · Elara Aerospace design render.*
+
+## What we’re building
+
+- **[Hopper](https://elara-aerospace.com/starleap.html)** is our vertical takeoff and landing demonstrator. It gives the team a way to study controlled landings and prepare for repeatable flight operations.
+- **[Starlight](https://elara-aerospace.com/starlight.html)** is our suborbital research vehicle programme, intended to give researchers and students access to flight experiments.
+
+## Start here on GitHub
+
+| Repository | What you’ll find |
+| :--- | :--- |
+| [Elara Aerospace website](https://github.com/elara-aerospace/elara-aerospace.github.io) | Source for our public website and project pages. |
+| [Infrastructure status](https://github.com/elara-aerospace/status.elara-aerospace.com) | Uptime monitoring for Elara’s IT services. |
+
+Check the README and license in each repository before reusing code. If you spot a bug or a documentation gap, open an issue in the relevant repository and tell us what you expected to find.
+
+## Work with Elara
+
+Want to build with us? [Apply to join the team](https://elara-aerospace.com/team.html). For research and industry collaborations, see [Partner with us](https://elara-aerospace.com/partner-with-us.html). Follow the work in our [newsroom](https://elara-aerospace.com/news.html).
