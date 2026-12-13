@@ -6,7 +6,7 @@ Elara Aerospace is a student-led nonprofit based in Garching near Munich, German
 
 [Explore Hopper](https://elara-aerospace.com/starleap.html) · [Browse repositories](https://github.com/orgs/elara-aerospace/repositories) · [Join the team](https://elara-aerospace.com/team.html) · [Partner with us](https://elara-aerospace.com/partner-with-us.html)
 
-[<img src="https://elara-aerospace.com/assets/optimized/site/hopper-hopper-design-with-four-landing-legs-propellant-tanks-and-engine-b440f603.webp" alt="Elara Aerospace Hopper flight demonstrator in a design rendering, standing on four landing legs" width="100%">](https://elara-aerospace.com/starleap.html)
+![Elara Aerospace Hopper flight demonstrator in a design rendering, standing on four landing legs](https://elara-aerospace.com/assets/optimized/site/hopper-hopper-design-with-four-landing-legs-propellant-tanks-and-engine-b440f603.webp)
 
 *Hopper · Elara Aerospace design render.*
 
